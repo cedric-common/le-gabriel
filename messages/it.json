@@ -10,11 +10,11 @@
     },
     "services": {
       "title": "Servizi · Le Gabriel",
-      "description": "Piscina, spa di nuoto, hammam, sauna, palestra di 400 m², parcheggio sicuro e colonnine di ricarica a Sari-Solenzara."
+      "description": "Piscina, spa di nuoto, hammam, sauna, palestra, area boxe, parcheggio sicuro e colonnine di ricarica a Sari-Solenzara."
     },
     "gym": {
       "title": "Palestra · Le Gabriel",
-      "description": "Palestra moderna di 400 m² a Sari-Solenzara, attrezzata Technogym: cardio, potenziamento muscolare e coaching privato. Aperta ai residenti e agli ospiti esterni."
+      "description": "Palestra moderna a Sari-Solenzara, attrezzata Technogym: cardio, potenziamento muscolare, coaching privato e un’area dedicata alla boxe. Aperta ai residenti e agli ospiti esterni."
     },
     "region": {
       "title": "La regione · Le Gabriel",
@@ -161,8 +161,8 @@
           "description": "Sauna per una parentesi di benessere tra mare e montagna."
         },
         {
-          "title": "Palestra di 400 m²",
-          "description": "Palestra moderna di 400 m² attrezzata con le ultime tecnologie Technogym."
+          "title": "Palestra",
+          "description": "Palestra moderna attrezzata con le ultime tecnologie Technogym, con un’area dedicata alla boxe."
         }
       ]
     },
@@ -235,8 +235,8 @@
     "eyebrow": "Benessere",
     "title": "Palestra",
     "introSurtitle": "Presentazione",
-    "introTitle": "400 m² di attrezzature Technogym",
-    "introText": "All’interno del nostro aparthotel, scoprite una palestra moderna di 400 m² pensata per offrire un’esperienza di allenamento di alto livello, in un contesto eccezionale tra mare e montagna. Attrezzata con le ultime tecnologie Technogym, la nostra area fitness mette a vostra disposizione macchine premium dedicate al cardio, al potenziamento muscolare, alla performance e al benessere.",
+    "introTitle": "Attrezzature Technogym",
+    "introText": "All’interno del nostro aparthotel, scoprite una palestra moderna pensata per offrire un’esperienza di allenamento di alto livello, in un contesto eccezionale tra mare e montagna. Attrezzata con le ultime tecnologie Technogym, la nostra area fitness mette a vostra disposizione macchine premium dedicate al cardio, al potenziamento muscolare, alla performance e al benessere. È prevista anche un’area dedicata alla boxe.",
     "hoursSurtitle": "Orari",
     "hoursTitle": "Orari di apertura",
     "weekdays": "Lunedì — Venerdì",
@@ -270,6 +270,11 @@
       {
         "title": "Coaching privato",
         "description": "Coaching privati su misura, adatti ai vostri obiettivi e al vostro livello, proposti in supplemento per un’esperienza personalizzata."
+      },
+      {
+        "id": "espace-boxe",
+        "title": "Area boxe",
+        "description": "È prevista anche un’area dedicata alla boxe."
       }
     ],
     "wellnessItems": [

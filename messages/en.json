@@ -10,11 +10,11 @@
     },
     "services": {
       "title": "Services · Le Gabriel",
-      "description": "Swimming pool, indoor swim spa, hammam, sauna, 400 m² gym, secure parking and EV charging in Sari-Solenzara."
+      "description": "Swimming pool, indoor swim spa, hammam, sauna, gym, boxing area, secure parking and EV charging in Sari-Solenzara."
     },
     "gym": {
       "title": "Gym · Le Gabriel",
-      "description": "A modern 400 m² Technogym-equipped gym in Sari-Solenzara: cardio, strength training and private coaching. Open to residents and outside guests."
+      "description": "A modern Technogym-equipped gym in Sari-Solenzara: cardio, strength training, private coaching and a dedicated boxing area. Open to residents and outside guests."
     },
     "region": {
       "title": "The Region · Le Gabriel",
@@ -161,8 +161,8 @@
           "description": "A sauna — a wellness pause between sea and mountains."
         },
         {
-          "title": "400 m² gym",
-          "description": "A modern 400 m² gym equipped with the latest Technogym technology."
+          "title": "Gym",
+          "description": "A modern gym equipped with the latest Technogym technology, with a dedicated boxing area."
         }
       ]
     },
@@ -235,8 +235,8 @@
     "eyebrow": "Wellness",
     "title": "Gym",
     "introSurtitle": "Overview",
-    "introTitle": "400 m² of Technogym equipment",
-    "introText": "Within our aparthotel, discover a modern 400 m² gym designed to offer a high-end training experience in an exceptional setting between sea and mountains. Equipped with the latest Technogym technology, our fitness space provides premium machines dedicated to cardio, strength training, performance and well-being.",
+    "introTitle": "Technogym equipment",
+    "introText": "Within our aparthotel, discover a modern gym designed to offer a high-end training experience in an exceptional setting between sea and mountains. Equipped with the latest Technogym technology, our fitness space provides premium machines dedicated to cardio, strength training, performance and well-being. A dedicated boxing area is also planned.",
     "hoursSurtitle": "Hours",
     "hoursTitle": "Opening hours",
     "weekdays": "Monday — Friday",
@@ -270,6 +270,11 @@
       {
         "title": "Private coaching",
         "description": "Tailored private coaching, adapted to your goals and level, available as an extra for a more personal experience."
+      },
+      {
+        "id": "espace-boxe",
+        "title": "Boxing area",
+        "description": "A dedicated boxing area is also planned."
       }
     ],
     "wellnessItems": [

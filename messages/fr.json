@@ -10,11 +10,11 @@
     },
     "services": {
       "title": "Services · Le Gabriel",
-      "description": "Piscine, spa de nage, hammam, sauna, salle de sport 400 m², parking sécurisé et bornes de recharge à Sari-Solenzara."
+      "description": "Piscine, spa de nage, hammam, sauna, salle de sport, espace boxe, parking sécurisé et bornes de recharge à Sari-Solenzara."
     },
     "gym": {
       "title": "Salle de sport · Le Gabriel",
-      "description": "Salle de sport moderne de 400 m² à Sari-Solenzara équipée Technogym : cardio, renforcement musculaire, coaching privé. Ouverte aux résidents et à la clientèle extérieure."
+      "description": "Salle de sport moderne à Sari-Solenzara équipée Technogym : cardio, renforcement musculaire, coaching privé et espace dédié à la boxe. Ouverte aux résidents et à la clientèle extérieure."
     },
     "region": {
       "title": "La Région · Le Gabriel",
@@ -161,8 +161,8 @@
           "description": "Sauna pour une parenthèse bien-être entre mer et montagne."
         },
         {
-          "title": "Salle de sport 400 m²",
-          "description": "Salle de sport moderne de 400 m² équipée des dernières technologies Technogym."
+          "title": "Salle de sport",
+          "description": "Salle de sport moderne équipée des dernières technologies Technogym, avec un espace dédié à la boxe."
         }
       ]
     },
@@ -235,8 +235,8 @@
     "eyebrow": "Bien-être",
     "title": "Salle de sport",
     "introSurtitle": "Présentation",
-    "introTitle": "400 m² d’équipements Technogym",
-    "introText": "Au sein de notre appart’hôtel, découvrez une salle de sport moderne de 400 m² pensée pour offrir une expérience d’entraînement haut de gamme dans un cadre exceptionnel entre mer et montagne. Équipée des dernières technologies Technogym, notre espace fitness met à votre disposition des équipements premium dédiés au cardio, au renforcement musculaire, à la performance et au bien-être.",
+    "introTitle": "Équipements Technogym",
+    "introText": "Au sein de notre appart’hôtel, découvrez une salle de sport moderne pensée pour offrir une expérience d’entraînement haut de gamme dans un cadre exceptionnel entre mer et montagne. Équipée des dernières technologies Technogym, notre espace fitness met à votre disposition des équipements premium dédiés au cardio, au renforcement musculaire, à la performance et au bien-être. Un espace dédié à la boxe est également prévu.",
     "hoursSurtitle": "Horaires",
     "hoursTitle": "Horaires d’ouverture",
     "weekdays": "Lundi — Vendredi",
@@ -270,6 +270,11 @@
       {
         "title": "Coaching privé",
         "description": "Des coachings privés sur mesure, adaptés à vos objectifs et à votre niveau, proposés en supplément pour une expérience personnalisée."
+      },
+      {
+        "id": "espace-boxe",
+        "title": "Espace boxe",
+        "description": "Un espace dédié à la boxe est également prévu."
       }
     ],
     "wellnessItems": [

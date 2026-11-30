@@ -16,7 +16,7 @@ export default async function SalleDeSportPage({ params }: { params: Promise<{ l
   const { locale } = await params
   setRequestLocale(locale)
   const t = await getTranslations('gym')
-  const equipments = t.raw('equipments') as { title: string; description: string }[]
+  const equipments = t.raw('equipments') as { id?: string; title: string; description: string }[]
   const wellness = t.raw('wellnessItems') as { title: string; description: string }[]
 
   return (
@@ -44,10 +44,10 @@ export default async function SalleDeSportPage({ params }: { params: Promise<{ l
               </div>
             </FadeIn>
 
-            <div className="grid md:grid-cols-3 gap-8 mb-20">
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-20">
               {equipments.map((eq, i) => (
-                <FadeIn key={i} delay={i * 0.08}>
-                  <div className="flex flex-col items-center text-center">
+                <FadeIn key={eq.id ?? i} delay={i * 0.08}>
+                  <div id={eq.id} className="flex flex-col items-center text-center scroll-mt-28">
                     <div className="w-10 h-10 flex items-center justify-center border border-[#6B7240]/30 text-[#6B7240] rounded-full text-[0.6rem] tracking-widest font-[family-name:var(--font-montserrat)] mb-4">{String(i + 1).padStart(2, '0')}</div>
                     <h3 className="text-[0.8rem] tracking-[0.2em] uppercase font-[family-name:var(--font-montserrat)] text-[#1A1A14] mb-3">{eq.title}</h3>
                     <p className="text-base font-[family-name:var(--font-cormorant)] text-[#1A1A14]/60 font-light leading-relaxed">{eq.description}</p>
